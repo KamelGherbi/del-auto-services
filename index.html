@@ -20,6 +20,7 @@
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
+<div class="maquette" role="note"><div class="container"><b>Maquette</b>Les services, horaires et conditions décrits ici restent à confirmer par le garage.</div></div>
 <div class="announce" role="note"><div class="container"><span>Achat de voitures et d'utilitaires · Bron et le Rhône</span><span>Lundi au vendredi, 10 h – 18 h · Samedi, 10 h – 16 h</span></div></div>
 <header class="header">
   <div class="container header__inner">
@@ -64,7 +65,17 @@
     
     <div class="field"><label for="f-etat">Son état</label><select id="f-etat" name="etat"><option>Elle roule</option><option>En panne</option><option>Accidentée</option><option>Sans contrôle technique</option></select></div>
     <div class="field"><label for="f-tel">Votre téléphone</label><input id="f-tel" name="telephone" type="tel" inputmode="tel" placeholder="06 00 00 00 00" autocomplete="tel" required></div>
-    <button class="btn btn--accent" type="submit">Envoyer ma demande <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="btn btn--accent" type="submit">Préparer ma demande <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+  <div class="envoi" data-envoi hidden>
+    <p class="envoi__titre" tabindex="-1">Votre demande est prête. Choisissez comment l'envoyer.</p>
+    <textarea class="envoi__msg" data-envoi-msg readonly rows="6" aria-label="Message préparé"></textarea>
+    <div class="envoi__actions">
+      <a class="btn btn--accent" data-envoi-sms href="sms:+33647425214">Envoyer par SMS</a>
+      <a class="btn btn--dark" data-envoi-mail href="mailto:delautoservices@gmail.com">Envoyer par e-mail</a>
+      <button class="btn btn--line" type="button" data-envoi-copier>Copier le message</button>
+    </div>
+    <p class="envoi__aide">Rien ne s'ouvre ? Copiez le message et envoyez-le au 06 47 42 52 14 ou à delautoservices@gmail.com. <strong data-envoi-etat role="status"></strong></p>
   </div>
   <p class="devis__note"><span>La demande part de votre téléphone ou de votre messagerie : ce site ne garde rien.</span><span>Plus simple ? <a href="tel:+33647425214">06 47 42 52 14</a></span></p>
 </form></div></div>
