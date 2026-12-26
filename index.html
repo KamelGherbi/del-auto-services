@@ -15,7 +15,6 @@
 <link rel="preload" href="static/polices/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="static/polices/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="static/styles.css">
-<script>document.documentElement.classList.add("js")</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoDealer", "name": "DEL AUTO Services", "telephone": "+33647425214", "email": "delautoservices@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "1 rue Laborde", "postalCode": "69500", "addressLocality": "Bron", "addressCountry": "FR"}}</script>
 </head>
 <body>
@@ -69,6 +68,7 @@
   </div>
   <div class="envoi" data-envoi hidden>
     <p class="envoi__titre" tabindex="-1">Votre demande est prête. Choisissez comment l'envoyer.</p>
+    <p class="envoi__incomplet" data-envoi-incomplet role="status" hidden>Indiquez la plaque et un numéro où vous rappeler : l'envoi reprendra ensuite.</p>
     <textarea class="envoi__msg" data-envoi-msg readonly rows="6" aria-label="Message préparé"></textarea>
     <div class="envoi__actions">
       <a class="btn btn--accent" data-envoi-sms href="sms:+33647425214">Envoyer par SMS</a>
@@ -176,7 +176,7 @@
     <div class="papiers__txt reveal">
       <p class="eyebrow">Le jour de la vente</p>
       <h2>Les papiers <em>à préparer.</em></h2>
-      <p class="lead">Cinq choses à réunir, et une de moins que pour une vente entre particuliers.</p>
+      <p class="lead">Cinq choses à réunir. Le contrôle technique n'en fait pas partie.</p>
       <div class="ticket">
   <p class="ticket__head"><strong>À préparer</strong><span>Vente à un professionnel</span></p>
   <ul>
@@ -221,7 +221,7 @@
       <p class="lead">Les réponses aux questions qu'on nous pose le plus souvent.</p>
       <a class="btn btn--dark" href="contact/">Poser une autre question <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
-    <div class="reveal"><details><summary>Faut-il un contrôle technique pour vous vendre ma voiture ?</summary><p>Non. Le contrôle technique de moins de 6 mois est exigé pour une vente à un particulier, pas pour une vente à un professionnel de l'automobile. Si vous en avez un, même défavorable, gardez-le : il nous aide à estimer.</p></details><details><summary>Ma voiture ne démarre plus. Comment faites-vous ?</summary><p>Dites-nous où elle se trouve et ce qui s'est passé. Si elle ne peut pas rouler, nous organisons son enlèvement une fois d'accord sur le prix.</p></details><details><summary>Comment suis-je payé ?</summary><p>Par virement ou par chèque de banque. Au-delà de 1 000 €, la loi interdit à un professionnel de régler en espèces : c'est aussi une protection pour vous.</p></details><details><summary>La carte grise n'est pas à mon nom.</summary><p>Seul le titulaire de la carte grise peut vendre. Pour une succession ou un véhicule de société, appelez-nous : nous vous dirons quels documents ajouter.</p></details><details><summary>Il reste un crédit ou un gage sur le véhicule.</summary><p>Un gage n'empêche pas à lui seul la vente : il est en général lié à un crédit, et l'organisme le lève une fois le crédit remboursé. Une opposition au transfert de la carte grise, en revanche, bloque la vente tant qu'elle n'est pas levée. Le certificat de situation administrative indique ce qui figure sur votre véhicule ; nous regardons la suite avec vous.</p></details><details><summary>Combien vaut ma voiture ?</summary><p>Cela dépend du modèle, de l'année, du kilométrage, de l'entretien et de ce qu'il y a à réparer. C'est pour cela que nous vous rappelons avant d'annoncer un chiffre, plutôt que d'afficher un prix automatique.</p></details></div>
+    <div class="reveal"><details><summary>Faut-il un contrôle technique pour vous vendre ma voiture ?</summary><p>Non. Pour une vente à un particulier, un contrôle technique de moins de 6 mois est exigé dès que la voiture a plus de 4 ans. Pour une vente à un professionnel de l'automobile, il ne l'est pas. Si vous en avez un, même défavorable, gardez-le : il nous aide à estimer.</p></details><details><summary>Ma voiture ne démarre plus. Comment faites-vous ?</summary><p>Dites-nous où elle se trouve et ce qui s'est passé. Si elle ne peut pas rouler, nous organisons son enlèvement une fois d'accord sur le prix.</p></details><details><summary>Comment suis-je payé ?</summary><p>Par virement ou par chèque de banque. Au-delà de 1 000 €, la loi interdit à un professionnel de régler en espèces : c'est aussi une protection pour vous.</p></details><details><summary>La carte grise n'est pas à mon nom.</summary><p>Seul le titulaire de la carte grise peut vendre. Pour une succession ou un véhicule de société, appelez-nous : nous vous dirons quels documents ajouter.</p></details><details><summary>Il reste un crédit ou un gage sur le véhicule.</summary><p>Un gage n'empêche pas à lui seul la vente : il est en général lié à un crédit, et l'organisme le lève une fois le crédit remboursé. Une opposition au transfert de la carte grise, en revanche, bloque la vente tant qu'elle n'est pas levée. Le certificat de situation administrative indique ce qui figure sur votre véhicule ; nous regardons la suite avec vous.</p></details><details><summary>Combien vaut ma voiture ?</summary><p>Cela dépend du modèle, de l'année, du kilométrage, de l'entretien et de ce qu'il y a à réparer. C'est pour cela que nous vous rappelons avant d'annoncer un chiffre, plutôt que d'afficher un prix automatique.</p></details></div>
   </div>
 </section>
 <section class="section section--orange appel">
