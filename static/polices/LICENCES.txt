@@ -1,4 +1,8 @@
-Polices auto-hébergées, toutes sous licence SIL Open Font License 1.1 :
-- Michroma (Vernon Adams), titres
-- Barlow Condensed (Jeremy Tribby), chiffres et libellés
-- Manrope (Mikhail Sharanda), texte courant
+Polices de ce site, auto-hébergées et redistribuées sous licence SIL Open Font License 1.1.
+Le texte complet de la licence et la notice de copyright de chaque famille sont dans les fichiers OFL-*.txt de ce dossier
+(fichiers OFL.txt d'origine, repris tels quels du dépôt google/fonts le 26/12/2026). Aucune de ces licences ne déclare de nom réservé.
+
+- michroma-400.woff2 — Michroma (titres). Copyright 2011 The Michroma Project Authors (https://github.com/googlefonts/Michroma-font). Licence : OFL-Michroma.txt.
+  Fichier dérivé de Michroma-Regular.ttf : réduit aux caractères latins et converti en WOFF2, sans autre modification.
+- manrope-var.woff2 — Manrope (texte courant). Copyright 2019 The Manrope Project Authors (https://github.com/sharanda/manrope), notice inscrite dans le fichier. Licence : OFL-Manrope.txt.
+- barlow-condensed-600.woff2, barlow-condensed-800.woff2 — Barlow Condensed (chiffres et libellés). Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow). Licence : OFL-Barlow-Condensed.txt.
