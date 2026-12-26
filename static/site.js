@@ -1,17 +1,5 @@
-// DEL AUTO Services : menu, plaque, préparation de la demande (SMS, e-mail ou copie), apparition des blocs.
+// DEL AUTO Services : plaque, préparation de la demande (SMS, e-mail ou copie), apparition des blocs. Le menu mobile est géré par un script écrit dans la page (build.py).
 (() => {
-  // Menu mobile : un seul réglage pour la classe, aria-expanded et le libellé, quel que soit le moyen de fermer
-  const burger = document.querySelector(".burger"), nav = document.getElementById("nav");
-  if (burger && nav) {
-    const regler = (ouvert) => {
-      nav.classList.toggle("is-open", ouvert);
-      burger.setAttribute("aria-expanded", String(ouvert));
-      burger.setAttribute("aria-label", ouvert ? "Fermer le menu" : "Ouvrir le menu");
-    };
-    burger.addEventListener("click", () => regler(!nav.classList.contains("is-open")));
-    nav.addEventListener("click", (e) => { if (e.target.closest("a")) regler(false); });
-  }
-
   // Plaque : majuscules, et tirets posés tout seuls pour le format AA-123-AA
   document.querySelectorAll('input[name="plaque"]').forEach((champ) => {
     champ.addEventListener("input", () => {

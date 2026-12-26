@@ -28,6 +28,7 @@
     <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><span></span><span></span></button>
   </div>
 </header>
+<script>(function(){var b=document.querySelector(".burger"),n=document.getElementById("nav");if(!b||!n)return;function r(o){n.classList.toggle("is-open",o);b.setAttribute("aria-expanded",String(o));b.setAttribute("aria-label",o?"Fermer le menu":"Ouvrir le menu")}b.addEventListener("click",function(){r(!n.classList.contains("is-open"))});n.addEventListener("click",function(e){if(e.target.closest("a"))r(false)});document.documentElement.classList.add("menu-pret")})();</script>
 <main id="contenu">
 <section class="page-hero"><div class="container">
   <p class="fil"><a href="../">Accueil</a><span>/</span><span>Mentions légales</span></p>
@@ -40,7 +41,8 @@
   <h2>Hébergeur</h2>
   <p>GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
   <h2>Données personnelles</h2>
-  <p>Ce site ne dépose aucun cookie de mesure ou de publicité et n'enregistre aucune donnée. Le formulaire de demande de prix prépare un SMS ou un e-mail que vous envoyez vous-même depuis votre appareil : les informations saisies ne transitent pas par ce site.</p>
+  <p>Ce site ne dépose aucun cookie de mesure ou de publicité. Le formulaire de demande de prix prépare un SMS ou un e-mail que vous envoyez vous-même depuis votre appareil : ce que vous y saisissez n'est ni transmis à ce site, ni conservé par lui.</p>
+  <p>Hébergement : GitHub enregistre l&#x27;adresse IP de chaque visiteur à des fins de sécurité. Ce traitement est effectué par GitHub ; l&#x27;éditeur du site n&#x27;a pas accès à ces journaux. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Politique de confidentialité de l'hébergeur</a>.</p>
   <p>Les informations que vous nous transmettez par téléphone, SMS ou e-mail servent uniquement à répondre à votre demande et à préparer la vente. Vous pouvez demander leur suppression à delautoservices@gmail.com.</p>
   <h2>Médiation de la consommation</h2>
   <p>Médiateur compétent : <span class="manque">à compléter</span>.</p>

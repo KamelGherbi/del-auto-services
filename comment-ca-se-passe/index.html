@@ -28,6 +28,7 @@
     <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><span></span><span></span></button>
   </div>
 </header>
+<script>(function(){var b=document.querySelector(".burger"),n=document.getElementById("nav");if(!b||!n)return;function r(o){n.classList.toggle("is-open",o);b.setAttribute("aria-expanded",String(o));b.setAttribute("aria-label",o?"Fermer le menu":"Ouvrir le menu")}b.addEventListener("click",function(){r(!n.classList.contains("is-open"))});n.addEventListener("click",function(e){if(e.target.closest("a"))r(false)});document.documentElement.classList.add("menu-pret")})();</script>
 <main id="contenu">
 <section class="page-hero"><div class="container">
   <p class="fil"><a href="../">Accueil</a><span>/</span><span>Comment ça se passe</span></p>

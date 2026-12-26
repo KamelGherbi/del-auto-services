@@ -372,10 +372,15 @@ p{text-wrap:pretty}
   .container,.container--narrow{width:min(1200px,100% - 36px)}
   .announce span+span{display:none}
   .announce .container{justify-content:center;text-align:center}
-  .nav{position:fixed;inset:var(--header-h) 0 auto 0;background:var(--ink);flex-direction:column;gap:0;padding:8px 18px 24px;margin:0;visibility:hidden;opacity:0;transform:translateY(-10px);transition:transform .25s ease,opacity .25s ease,visibility 0s linear .25s;border-top:1px solid var(--ink-line);z-index:-1}
-  .nav.is-open{visibility:visible;opacity:1;transform:none;transition-delay:0s}
-  .nav a{padding:16px 4px;font-size:1.08rem;border-bottom:1px solid var(--ink-line);opacity:1}
-  .burger{display:block}
+  /* Sans JavaScript : les liens restent affichés sous le logo. Le menu n'est replié que par le script du menu (classe menu-pret). */
+  .header__inner{flex-wrap:wrap;height:auto;min-height:var(--header-h);gap:0 20px}
+  .nav{order:3;width:100%;flex-wrap:wrap;gap:0 22px;margin:0;padding:0 0 12px}
+  .nav a{padding:9px 0;font-size:1rem;opacity:1}
+  .menu-pret .header__inner{flex-wrap:nowrap;height:var(--header-h);gap:28px}
+  .menu-pret .nav{order:0;width:auto;position:fixed;inset:var(--header-h) 0 auto 0;background:var(--ink);flex-direction:column;flex-wrap:nowrap;gap:0;padding:8px 18px 24px;visibility:hidden;opacity:0;transform:translateY(-10px);transition:transform .25s ease,opacity .25s ease,visibility 0s linear .25s;border-top:1px solid var(--ink-line);z-index:-1}
+  .menu-pret .nav.is-open{visibility:visible;opacity:1;transform:none;transition-delay:0s}
+  .menu-pret .nav a{padding:16px 4px;font-size:1.08rem;border-bottom:1px solid var(--ink-line)}
+  .menu-pret .burger{display:block}
   .header__cta{display:none}
   .hero{display:flex;flex-direction:column}
   .hero__img{position:relative;height:300px;object-position:80% 55%;z-index:0;transform:none}
