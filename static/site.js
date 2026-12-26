@@ -1,14 +1,15 @@
 // DEL AUTO Services : menu, plaque, préparation de la demande (SMS, e-mail ou copie), apparition des blocs.
 (() => {
-  // Menu mobile
+  // Menu mobile : un seul réglage pour la classe, aria-expanded et le libellé, quel que soit le moyen de fermer
   const burger = document.querySelector(".burger"), nav = document.getElementById("nav");
   if (burger && nav) {
-    burger.addEventListener("click", () => {
-      const ouvert = nav.classList.toggle("is-open");
+    const regler = (ouvert) => {
+      nav.classList.toggle("is-open", ouvert);
       burger.setAttribute("aria-expanded", String(ouvert));
       burger.setAttribute("aria-label", ouvert ? "Fermer le menu" : "Ouvrir le menu");
-    });
-    nav.addEventListener("click", (e) => { if (e.target.closest("a")) { nav.classList.remove("is-open"); burger.setAttribute("aria-expanded", "false"); } });
+    };
+    burger.addEventListener("click", () => regler(!nav.classList.contains("is-open")));
+    nav.addEventListener("click", (e) => { if (e.target.closest("a")) regler(false); });
   }
 
   // Plaque : majuscules, et tirets posés tout seuls pour le format AA-123-AA
