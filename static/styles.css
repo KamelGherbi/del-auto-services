@@ -31,7 +31,7 @@ button{cursor:pointer}
 em{font-style:italic}
 :focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 16px;border-radius:8px;z-index:100}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#15181b;font-weight:700;padding:10px 16px;border-radius:8px;z-index:100}
 .skip:focus{left:8px}
 .container{width:min(1200px,100% - 48px);margin-inline:auto}
 .container--narrow{width:min(860px,100% - 48px);margin-inline:auto}
@@ -443,8 +443,10 @@ h1 em,h2 em{font-style:normal;color:var(--orange)}
 .btn--accent{box-shadow:0 0 0 1px rgba(255,255,255,.08) inset,0 18px 40px -18px rgba(242,143,28,.95)}
 .btn--dark{background:var(--text);color:var(--ink)}
 .btn--dark:hover{background:#fff}
-.btn--line{border-color:var(--line);color:var(--text)}
-.btn--line:hover{border-color:var(--text)}
+/* fond explicite : un <button> garde sinon le fond clair du navigateur, illisible avec un texte clair */
+.btn--line{background:transparent;border-color:rgba(255,255,255,.34);color:var(--text)}
+.btn--line:hover{border-color:var(--text);background:rgba(255,255,255,.06)}
+.btn--line:disabled{opacity:.5;cursor:not-allowed}
 .link{font-family:var(--cond);font-weight:600;font-size:1.06rem;letter-spacing:.08em;text-transform:uppercase}
 
 /* En-tête et logo */
