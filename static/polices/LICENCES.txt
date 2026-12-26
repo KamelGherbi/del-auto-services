@@ -1,0 +1,4 @@
+Polices auto-hébergées, toutes sous licence SIL Open Font License 1.1 :
+- Michroma (Vernon Adams), titres
+- Barlow Condensed (Jeremy Tribby), chiffres et libellés
+- Manrope (Mikhail Sharanda), texte courant

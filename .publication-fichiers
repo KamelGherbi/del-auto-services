@@ -9,8 +9,12 @@ robots.txt
 static/favicon.svg
 static/img/accidentee-p.webp
 static/img/accidentee.webp
+static/img/atelier-p.webp
+static/img/atelier.webp
 static/img/cles-p.webp
 static/img/cles.webp
+static/img/feu-p.webp
+static/img/feu.webp
 static/img/hero-p.webp
 static/img/hero.webp
 static/img/kilometrage-p.webp
@@ -21,10 +25,10 @@ static/img/roule-p.webp
 static/img/roule.webp
 static/img/utilitaire-p.webp
 static/img/utilitaire.webp
+static/polices/LICENCES.txt
 static/polices/barlow-condensed-600.woff2
 static/polices/barlow-condensed-800.woff2
-static/polices/instrument-serif-400-italic.woff2
-static/polices/instrument-serif-400.woff2
 static/polices/manrope-var.woff2
+static/polices/michroma-400.woff2
 static/site.js
 static/styles.css
